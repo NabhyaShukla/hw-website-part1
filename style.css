@@ -1,0 +1,14 @@
+.bg-gradient{
+    background: linear-gradient(90deg, rgb(92, 58, 0), rgb(43, 22, 0));
+    border: 3px solid black;
+
+}
+
+body{
+    background-image: url(https://preview.redd.it/how-many-cities-places-you-think-that-will-be-in-gta-6-v0-1apejmv166jc1.jpeg?auto=webp&s=2d5677d04f72dd1a9ada615eaaec1eea05894898);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+}
